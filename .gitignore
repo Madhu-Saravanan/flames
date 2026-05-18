@@ -1,0 +1,13 @@
+# Real credentials — never commit
+config.json
+
+# Local dev only
+setup_db.php
+.claude/
+
+# Tracked separately (no credentials)
+# db_config.php — intentionally not ignored
+
+# OS junk
+.DS_Store
+Thumbs.db
